@@ -2,7 +2,7 @@ module github.com/zinrai/sakura-kms
 
 go 1.26.0
 
-require github.com/sacloud/sacloud-sdk-go v0.9.1
+require github.com/sacloud/sacloud-sdk-go v0.10.0
 
 require (
 	github.com/benbjohnson/clock v1.3.5 // indirect
@@ -27,8 +27,8 @@ require (
 	go.uber.org/multierr v1.11.0 // indirect
 	go.uber.org/ratelimit v0.3.1 // indirect
 	go.uber.org/zap v1.28.0 // indirect
-	golang.org/x/exp v0.0.0-20260410095643-746e56fc9e2f // indirect
-	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/exp v0.0.0-20261113113407-e3970619a1a4 // indirect
+	golang.org/x/net v0.63.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
